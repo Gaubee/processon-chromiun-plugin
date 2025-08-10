@@ -1,0 +1,10 @@
+{
+  "name": "processon-chromiun-plugin",
+  "private": true,
+  "files": [
+    "icons",
+    "src",
+    "manifest.json",
+    "popup.html"
+  ]
+}
